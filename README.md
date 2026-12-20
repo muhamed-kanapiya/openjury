@@ -25,8 +25,17 @@ OpenJury is for organizers of hackathons, olympiads, grants and pitch days, and 
 | Sealing, shared fingerprint, reveal, ranking by weights, shared places for ties | Works, 11 tests |
 | Public file that recomputes every fingerprint in the browser | Works |
 | Reading memos from Zcash testnet with a viewing key | Works, checked against the live testnet |
-| Recording the fingerprint in Zcash testnet (`npm run zcash -- record`) | Written; the first transaction is pending |
+| Recording the fingerprint in Zcash testnet (`npm run zcash -- record`) | Works, mined in block 4766496 |
 | Demo tab | Simulated in the browser, and labelled so |
+
+### Real testnet transaction
+
+`records/demo.json` holds a fictional event whose fingerprint was recorded on December 20, 2026:
+
+- Transaction: [`f0e0f6e5c190655f59f1ef425c4391c4347e4b6aefc109f187c75436e1af1722`](https://testnet.zcashexplorer.app/transactions/f0e0f6e5c190655f59f1ef425c4391c4347e4b6aefc109f187c75436e1af1722), block 4766496
+- Its memo, decrypted by `npm run check -- records/demo.json` with the published viewing key: `OJ1:f29dc8a6d3673a04:659bf5ad7649f8b13ecf5fb339ca5572631755188bd52cb4ec902223ac95ecee`
+
+The example's scores were already public when it was recorded, so it shows that the mechanism works, not that these scores were once secret.
 
 ## 3. How it uses Zcash
 
@@ -89,6 +98,7 @@ Never put real ZEC in this wallet. Free test coins: https://faucet.testnet.valar
 ## 6. Code
 
 - `assets/core.js`: seals, ranking and checks. The browser, the command line and the tests share this file.
+- `assets/hero.js`: the animated landing scene. It hashes with the same functions as the product.
 - `assets/app.js`: demo, organizer, judge and check screens.
 - `tools/zcash.mjs`, `tools/check.mjs`, `tools/lib.mjs`: recording and reading the memo.
 - `records/demo.json`: a fictional event.

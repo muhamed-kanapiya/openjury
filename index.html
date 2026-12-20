@@ -8,33 +8,35 @@
 <link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/onest@5/index.css"><link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="./">OpenJury<i aria-hidden="true"></i></a><a href="app.html" data-t="open">Open the app</a><a href="https://github.com/muhamed-kanapiya/openjury">GitHub</a><button class="lang" id="lang">RU</button></div></header>
+<header><div class="wrap"><a class="logo" href="./">OpenJury<i aria-hidden="true"></i></a><a href="app.html" data-t="open">Open the app</a><a class="gh" href="https://github.com/muhamed-kanapiya/openjury">GitHub</a><button class="lang" id="lang">RU</button></div></header>
 <main>
 <div class="wrap hero"><div>
 <h1 data-t="h1">Sealed scores. Open results.</h1>
 <p class="lead" data-t="lead">Hackathon judging that anyone can check. Judges seal their scores before they see anyone else's, and Zcash keeps the proof that nothing changed afterwards.</p>
 <div class="row"><a class="go" href="app.html#demo" data-t="try">Try the demo</a><a class="alt" href="app.html#new" data-t="run">Judge your event</a></div>
-</div><div class="demo"><div class="scroll" id="board"></div><div class="bar"><p id="say" role="status"></p><button class="go" id="act"></button></div></div></div>
+</div><div><div class="scene" id="scene"></div><div class="under"><p class="mut" data-t="sc">Press a sheet to change a score. Every change moves the shared fingerprint.</p><button class="pause" id="pause"></button></div></div></div>
 
 <section class="white"><div class="wrap"><h2 data-t="why">A spreadsheet cannot prove it was not edited</h2>
 <div class="three"><div><h3 data-t="w1">Judges see each other</h3><p class="mut" data-t="w1p">In a shared sheet, the first high score pulls the next ones up. Independent opinions stop being independent.</p></div>
 <div><h3 data-t="w2">One cell decides a prize</h3><p class="mut" data-t="w2p">In our demo, one judge's 4 becomes a 5 and first place changes hands. Nobody in the room would notice.</p></div>
 <div><h3 data-t="w3">Teams have to trust</h3><p class="mut" data-t="w3p">Honest organizers have the same problem: when someone doubts the result, they have nothing to show.</p></div></div></div></section>
 
-<section class="plain"><div class="wrap"><h2 data-t="how">From scores to a result anyone can check</h2><ol class="how">
-<li><b>1</b><h3 data-t="s1">Judges score alone</h3><p class="mut" data-t="s1p">Each judge opens a personal link on their own device. Sealing turns the sheet into a fingerprint. The organizer gets the fingerprint, not the scores.</p></li>
-<li><b>2</b><h3 data-t="s2">The fingerprint goes to Zcash</h3><p class="mut" data-t="s2p">All seals become one shared fingerprint, sent in the encrypted memo of a shielded transaction. From that block on, the date and the content are fixed.</p></li>
-<li><b>3</b><h3 data-t="s3">Scores are revealed</h3><p class="mut" data-t="s3p">Judges send their opening codes. A sheet that differs from its seal by one point is refused.</p></li>
-<li><b>4</b><h3 data-t="s4">Anyone checks</h3><p class="mut" data-t="s4p">The organizer publishes one file with the scores and a viewing key. The page recomputes every fingerprint, and one command reads the memo from Zcash.</p></li></ol></div></section>
+<section class="plain"><div class="wrap hero" style="padding-top:0;padding-bottom:0"><div><h2 data-t="tr">One point is enough to change the winner</h2><p class="lead" data-t="trp">Open the scores, then change a single one. The ranking flips, and the judge's seal gives it away.</p></div><div class="demo"><div class="scroll" id="board"></div><div class="bar"><p id="say" role="status"></p><button class="go" id="act"></button></div></div></div></section>
 
-<section class="white"><div class="wrap split"><div><h2 data-t="z">Why Zcash, and not a post with a hash</h2><p data-t="zp">A post can be deleted, and a public chain shows everyone that judging is over. A shielded memo is dated and permanent, but stays private until the organizer shares the viewing key.</p>
+<section class="white"><div class="wrap"><h2 data-t="how">From scores to a result anyone can check</h2><ol class="how">
+<li><b>1</b><svg class="ic" viewBox="0 0 96 66" aria-hidden="true"><rect class="d" pathLength="1" x="14" y="6" width="44" height="54"/><path class="d" pathLength="1" d="M23 20h26M23 30h18"/><path class="a l d" pathLength="1" d="M4 44H82"/></svg><h3 data-t="s1">Judges score alone</h3><p class="mut" data-t="s1p">Each judge opens a personal link on their own device. Sealing turns the sheet into a fingerprint. The organizer gets the fingerprint, not the scores.</p></li>
+<li><b>2</b><svg class="ic" viewBox="0 0 96 66" aria-hidden="true"><rect class="d" pathLength="1" x="6" y="12" width="34" height="38"/><rect class="d" pathLength="1" x="56" y="12" width="34" height="38"/><path class="d" pathLength="1" d="M40 31H56"/><path class="a l d" pathLength="1" d="M58 40H88"/></svg><h3 data-t="s2">The fingerprint goes to Zcash</h3><p class="mut" data-t="s2p">All seals become one shared fingerprint, sent in the encrypted memo of a shielded transaction. From that block on, the date and the content are fixed.</p></li>
+<li><b>3</b><svg class="ic" viewBox="0 0 96 66" aria-hidden="true"><circle class="d" pathLength="1" cx="66" cy="32" r="14"/><path class="d" pathLength="1" d="M52 32H8M12 32v13M25 32v10"/><path class="a l d" pathLength="1" d="M58 32h16"/></svg><h3 data-t="s3">Scores are revealed</h3><p class="mut" data-t="s3p">Judges send their opening codes. A sheet that differs from its seal by one point is refused.</p></li>
+<li><b>4</b><svg class="ic" viewBox="0 0 96 66" aria-hidden="true"><circle class="d" pathLength="1" cx="38" cy="28" r="22"/><path class="d" pathLength="1" d="M54 44L74 62"/><path class="g l d" pathLength="1" d="M28 28l8 8 14-16"/></svg><h3 data-t="s4">Anyone checks</h3><p class="mut" data-t="s4p">The organizer publishes one file with the scores and a viewing key. The page recomputes every fingerprint, and one command reads the memo from Zcash.</p></li></ol></div></section>
+
+<section class="plain"><div class="wrap split"><div><h2 data-t="z">Why Zcash, and not a post with a hash</h2><p data-t="zp">A post can be deleted, and a public chain shows everyone that judging is over. A shielded memo is dated and permanent, but stays private until the organizer shares the viewing key.</p>
 <p data-t="zp2">That key also exposes the cleverest cheat. If an organizer records several versions to pick the best one later, the key shows all of them, and the check fails.</p><div class="seal"><span data-t="memo">The whole memo, 85 bytes of 512</span><span class="hash" id="memo"></span></div></div>
 <dl class="facts"><dt data-t="f1">What Zcash guarantees</dt><dd data-t="f1p">The memo existed in that block, has not changed, and was sent by the holder of the organizer's wallet.</dd>
 <dt data-t="f2">What OpenJury checks</dt><dd data-t="f2p">The event, projects, judges, weights and every score match the fingerprint in the memo.</dd>
 <dt data-t="f3">What stays private</dt><dd data-t="f3p">Scores until the reveal. The app has no server: sheets stay in each judge's browser.</dd>
 <dt data-t="f4">What nobody can prove</dt><dd data-t="f4p">That a judge was fair, or that judges did not talk. OpenJury shows that scores were not changed after sealing.</dd></dl></div></section>
 
-<section class="plain"><div class="wrap"><h2 data-t="who">For any contest with a jury</h2><div class="three"><div><h3 data-t="u1">Hackathons</h3><p class="mut" data-t="u1p">Comes with five criteria and the 30, 25, 20, 15, 10 weights of Zcash Build Weekend.</p></div><div><h3 data-t="u2">Olympiads and student contests</h3><p class="mut" data-t="u2p">Set your own criteria and weights. They are sealed together with the scores.</p></div><div><h3 data-t="u3">Grants and pitch days</h3><p class="mut" data-t="u3p">Give applicants a file they can check instead of asking them to believe.</p></div></div></div></section>
+<section class="white"><div class="wrap"><h2 data-t="who">For any contest with a jury</h2><div class="three"><div><h3 data-t="u1">Hackathons</h3><p class="mut" data-t="u1p">Comes with five criteria and the 30, 25, 20, 15, 10 weights of Zcash Build Weekend.</p></div><div><h3 data-t="u2">Olympiads and student contests</h3><p class="mut" data-t="u2p">Set your own criteria and weights. They are sealed together with the scores.</p></div><div><h3 data-t="u3">Grants and pitch days</h3><p class="mut" data-t="u3p">Give applicants a file they can check instead of asking them to believe.</p></div></div></div></section>
 
 <section class="dark"><div class="wrap"><h2 data-t="cta">Change one score and see if you get away with it</h2><p class="mut" data-t="ctap">The demo takes a minute. No wallet and no sign-up.</p><div class="row"><a class="go" href="app.html#demo" data-t="try">Try the demo</a><a class="alt" href="app.html#check" data-t="chk">Check a result</a></div></div></section>
 </main>
@@ -43,7 +45,8 @@
 import { lang, toggle, esc } from "./assets/lang.js";
 import { DEFAULT_CRITERIA, ranking } from "./assets/core.js";
 import { DEMO } from "./assets/demo.js";
-const RU = { open:"Открыть приложение",h1:"Оценки запечатаны. Результаты открыты.",lead:"Судейство хакатонов, которое может проверить любой. Судьи запечатывают баллы до того, как увидят чужие, а Zcash хранит доказательство, что потом ничего не поменяли.",try:"Попробовать демо",run:"Провести судейство",
+import { scene } from "./assets/hero.js";
+const RU = { open:"Открыть приложение",h1:"Оценки запечатаны. Результаты открыты.",lead:"Судейство хакатонов, которое может проверить любой. Судьи запечатывают баллы до того, как увидят чужие, а Zcash хранит доказательство, что потом ничего не поменяли.",try:"Попробовать демо",run:"Провести судейство",sc:"Нажмите на лист, чтобы изменить балл. Каждое изменение меняет общий отпечаток.",tr:"Одного балла хватит, чтобы сменить победителя",trp:"Откройте оценки и измените одну. Места поменяются, но печать судьи это выдаст.",
 why:"Таблица не докажет, что её не правили",w1:"Судьи видят друг друга",w1p:"В общей таблице первая высокая оценка тянет за собой следующие. Независимые мнения перестают быть независимыми.",w2:"Одна ячейка решает приз",w2p:"В нашем демо у одного судьи 4 превращается в 5, и первое место переходит к другому. В зале этого никто не заметит.",w3:"Командам остаётся верить",w3p:"Честным организаторам тоже тяжело: если в результате сомневаются, показать им нечего.",
 how:"От оценок до результата, который можно проверить",s1:"Судьи оценивают сами",s1p:"Каждый открывает личную ссылку на своём устройстве. Запечатанный лист превращается в отпечаток. Организатор получает отпечаток, а не баллы.",s2:"Отпечаток уходит в Zcash",s2p:"Все печати складываются в один общий отпечаток. Он уходит в зашифрованном memo закрытой транзакции, и с этого блока дата и содержание зафиксированы.",s3:"Баллы раскрывают",s3p:"Судьи присылают коды раскрытия. Лист, который отличается от своей печати хотя бы на балл, не принимается.",s4:"Проверяет любой",s4p:"Организатор публикует один файл с баллами и ключом просмотра. Страница пересчитывает все отпечатки, а одна команда читает memo из Zcash.",
 z:"Почему Zcash, а не пост с хешем",zp:"Пост можно удалить, а открытый блокчейн покажет всем, что судейство закончилось. Закрытое memo датировано и остаётся навсегда, но его не видно, пока организатор не поделится ключом просмотра.",zp2:"Этот ключ раскрывает и самый хитрый обман. Если организатор запишет несколько версий, чтобы потом выбрать удобную, ключ покажет их все, и проверка не пройдёт.",memo:"Всё memo целиком, 85 байт из 512",
@@ -61,7 +64,12 @@ function board(peel) {
   say.textContent = L.s[st]; say.className = st === 2 ? "bad" : "mut"; act.textContent = L.b[st];
 }
 const say = document.getElementById("say"), act = document.getElementById("act");
-function draw() { document.documentElement.lang = lang; document.getElementById("lang").textContent = lang === "en" ? "RU" : "EN"; document.querySelectorAll("[data-t]").forEach((e) => (e.textContent = lang === "ru" ? RU[e.dataset.t] : EN[e.dataset.t])); board(); }
+const sc = scene(document.getElementById("scene"), DEMO.event.judges), pause = document.getElementById("pause");
+const pz = () => { pause.hidden = sc.still; pause.textContent = lang === "ru" ? (sc.on ? "Пауза" : "Продолжить") : sc.on ? "Pause" : "Play"; sc.label((n) => (lang === "ru" ? `Изменить балл: ${n}` : `Change a score: ${n}`)); };
+pause.onclick = () => { sc.toggle(); pz(); };
+const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("seen"); io.unobserve(e.target); } }), { threshold: 0.4 });
+document.querySelectorAll(".how li").forEach((e) => io.observe(e));
+function draw() { document.documentElement.lang = lang; document.getElementById("lang").textContent = lang === "en" ? "RU" : "EN"; document.querySelectorAll("[data-t]").forEach((e) => (e.textContent = lang === "ru" ? RU[e.dataset.t] : EN[e.dataset.t])); board(); pz(); }
 act.onclick = () => { st = (st + 1) % 3; board(st === 1); };
 document.getElementById("lang").onclick = () => { toggle(); draw(); };
 document.getElementById("memo").textContent = "OJ1:8f…"; draw();

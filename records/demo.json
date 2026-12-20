@@ -144,5 +144,11 @@
       ],
       "salt": "cc72138675279ce0a5904d8b7803f24e"
     }
-  ]
+  ],
+  "zcash": {
+    "network": "testnet",
+    "txid": "f0e0f6e5c190655f59f1ef425c4391c4347e4b6aefc109f187c75436e1af1722",
+    "ufvk": "uviewtest1jjjw890754grajr0nt28ts3hdxz3chpv9cyexh6j002jjufvlmgkmf9j96t8fu9a7w30sm86fqrva8l2wrhh7d8685qf0xqcrzluze6ygu4mydupf756g2zk94rq2lnyja7y7pq7vavpeqrnrzmeeuawgnxnzr3jmhe8ewdx8703jh9paa8tzwegs3r6zgs6p7gthfu88xx0lkqazjp8aslh5pn0xz7ry44yt33ugylqsv2yd42lrn6djqvtunh3ygthem3k2zf8ane2gzlg4uxt8au2lhsqpjxkslgezapa6uvu7u8trj8h7ctaeqk22ydnwj6rnc96rjf3djacsp8vr5herncdeagnqe63s64w07cnapzjrak7hum60h0tndcaa80fpm4lvklzrq4e63t9w97wwt3fkxchjukxgda75cn0dwt36l8p08fs4x5p22fdpwk2glamx79ryn5ny3pxgwkvv4rncjs6ccu8nzmp2nrnjsj7pe2m",
+    "birthday": 4766485
+  }
 }
