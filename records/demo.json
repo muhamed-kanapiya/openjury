@@ -1,0 +1,148 @@
+{
+  "v": 1,
+  "id": "f29dc8a6d3673a04",
+  "event": {
+    "name": "Demo Hack 2026",
+    "projects": [
+      "Steppe Pay",
+      "Open Yurt",
+      "Night Bus",
+      "Tulip Notes"
+    ],
+    "judges": [
+      "Aigerim",
+      "Daniyar",
+      "Maria"
+    ],
+    "criteria": [
+      [
+        "Functionality",
+        30
+      ],
+      [
+        "Use of Zcash",
+        25
+      ],
+      [
+        "Usefulness and creativity",
+        20
+      ],
+      [
+        "Privacy and security",
+        15
+      ],
+      [
+        "Code and documentation",
+        10
+      ]
+    ]
+  },
+  "seals": [
+    "b593b55a99effa8fb05f613455de51590996461235dfe6405ac5be976a1ab832",
+    "2756a4d36c511ea0d89a82d133f081c886ff223f2b5ef88a0b9ec38dfa52ce43",
+    "79bffc0f15ff16eb5569b66e0312fc94923edee326743829620fdb4cb1010db5"
+  ],
+  "root": "659bf5ad7649f8b13ecf5fb339ca5572631755188bd52cb4ec902223ac95ecee",
+  "memo": "OJ1:f29dc8a6d3673a04:659bf5ad7649f8b13ecf5fb339ca5572631755188bd52cb4ec902223ac95ecee",
+  "sheets": [
+    {
+      "scores": [
+        [
+          4,
+          4,
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          4,
+          4,
+          3
+        ],
+        [
+          3,
+          3,
+          4,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          2,
+          3,
+          3
+        ]
+      ],
+      "salt": "08df4b8c864f313ad74115fbe45ed5a4"
+    },
+    {
+      "scores": [
+        [
+          5,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          5,
+          4,
+          4
+        ],
+        [
+          3,
+          4,
+          3,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          3,
+          2,
+          3
+        ]
+      ],
+      "salt": "07b3bcf54ba2529a283dd3ff78edb32b"
+    },
+    {
+      "scores": [
+        [
+          4,
+          5,
+          4,
+          4,
+          3
+        ],
+        [
+          4,
+          4,
+          4,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          3,
+          3,
+          2
+        ]
+      ],
+      "salt": "cc72138675279ce0a5904d8b7803f24e"
+    }
+  ]
+}

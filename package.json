@@ -1,0 +1,22 @@
+{
+  "name": "openjury",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sealed scores. Open results. Hackathon judging that anyone can check, anchored in a shielded Zcash memo.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.3"
+  },
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test",
+    "postinstall": "node tools/patch-zcashjs.mjs",
+    "check": "node tools/check.mjs",
+    "zcash": "node tools/zcash.mjs"
+  },
+  "dependencies": {
+    "@scure/bip39": "1.6.0",
+    "@zcashlabs/zcash.js": "2.0.1"
+  }
+}
