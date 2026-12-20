@@ -80,3 +80,14 @@ pre{background:var(--ink);color:#fff;padding:14px 16px;overflow-x:auto;font-size
 .ic .d{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .8s cubic-bezier(.6,0,.2,1)}.ic .l{transition-delay:.55s}.seen .ic .d{stroke-dashoffset:0}
 @media(max-width:860px){.how li{grid-template-columns:40px minmax(0,1fr) 84px}.how li b{grid-row:1}.how li h3{grid-column:2;grid-row:1}.how li .ic{grid-column:3;grid-row:1;width:76px}.how p{grid-column:2/4}}
 @media(prefers-reduced-motion:reduce){.ic .d{transition:none;stroke-dashoffset:0}.bar,.lift{transition:none}}
+.cheats{display:grid;gap:0;align-content:start}.cheats button{background:none;border:0;border-top:1px solid var(--line);text-align:left;padding:13px 12px 13px 0;font-size:18px;position:relative;transition:padding .25s}
+.cheats button:hover{padding-left:8px}.cheats button[aria-pressed=true]{font-weight:700;background:var(--tape);padding-left:16px}
+#lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:56px;margin-top:30px}.labout{position:relative;min-height:440px}.labout>p{font-size:18px;min-height:56px}
+.labout li{animation:show .3s calc(var(--i)*90ms) both}.stamp{display:inline-block;margin-top:18px;border:5px solid var(--ok);color:var(--ok);font-size:30px;letter-spacing:-.02em;padding:4px 18px 6px;transform:rotate(-4deg);animation:stamp .35s calc(var(--i)*90ms + 80ms) both cubic-bezier(.2,1.6,.4,1)}.stamp.no{border-color:var(--bad);color:var(--bad)}
+@keyframes show{from{opacity:0}}@keyframes stamp{from{opacity:0;transform:rotate(-4deg) scale(2)}}
+.real{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;align-items:center}.real dl{margin:24px 0 0}.real dt{color:#B9C6DC;margin-top:14px}.real dd{margin:0;font-size:18px;overflow-wrap:anywhere}
+.term{background:#0B1830;border:1px solid #3A4F7A;padding:20px 22px;overflow-x:auto;font:15px/1.75 ui-monospace,Consolas,Menlo,monospace;margin:0}.term span{display:block;white-space:pre;opacity:0}.term.seen span{opacity:1;transition:opacity .12s calc(var(--i)*230ms)}.term i{font-style:normal;color:#6FD3A7}.term b{color:var(--tape);font-size:20px}
+.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:56px}.faq details{border-top:1px solid var(--line)}.faq summary{cursor:pointer;font-weight:700;font-size:18px;padding:16px 0}.faq details p{padding-bottom:8px}
+.cta{background:var(--tape);padding:72px 0}.cta .mut{color:var(--ink)}
+@media(max-width:860px){#lab,.real,.faq{grid-template-columns:minmax(0,1fr);gap:30px}.cta{padding:52px 0}.term{font-size:13px;padding:16px}}
+@media(prefers-reduced-motion:reduce){.labout li,.stamp{animation:none}.term span{opacity:1;transition:none!important}}

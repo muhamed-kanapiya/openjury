@@ -99,6 +99,7 @@ Never put real ZEC in this wallet. Free test coins: https://faucet.testnet.valar
 
 - `assets/core.js`: seals, ranking and checks. The browser, the command line and the tests share this file.
 - `assets/hero.js`: the animated landing scene. It hashes with the same functions as the product.
+- `assets/lab.js`: the landing page attack lab, which runs the real check on edited copies of the example.
 - `assets/app.js`: demo, organizer, judge and check screens.
 - `tools/zcash.mjs`, `tools/check.mjs`, `tools/lib.mjs`: recording and reading the memo.
 - `records/demo.json`: a fictional event.
